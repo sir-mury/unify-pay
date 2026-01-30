@@ -1,16 +1,11 @@
-# unify_pay
+# Unify Pay
 
-A new Flutter project.
+A Solana - Flutter Project.
 
-## Getting Started
+## About Project
 
-This project is a starting point for a Flutter application.
+#### This project aims to create a payment gateway for accepting payments in **USDC** with the power of **Solana blockchain** and **Solana Pay**.
 
-A few resources to get you started if this is your first Flutter project:
+#### It can be integrated into existing EMR's that are looking to support native _blockchain_ payments
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+#### It leverages the power of Flutter and Javascript
